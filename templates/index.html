@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Api with html -> patient management</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+
+<body>
+    <h1>Patient management system</h1>
+
+    <!-- get button selection -->
+    <h2>Check patient data</h2>
+    <input type="text" id="patientId" placeholder="Enter patient id(e.g P001)">
+    <button onclick="checkPatient()">Get Patient Data</button>
+
+    <script>
+        function checkPatient() {
+            const id = document.getElementById("patientId").value;
+            if (id) {
+                // redirects to the @app.get('patient/{patient_id}') rout
+                window.location.href = "/patient/" + id;
+            }
+        }
+    </script>
+
+    <hr>
+
+    <!-- Create button section -->
+    <h2>
+        Create NEW PATIENT
+    </h2>
+
+    <form action="/create" method="POST">
+        <label>Id: </label>
+        <input type="text" name="id" required> <br><br>
+
+        <label>Name: </label>
+        <input type="text" name="name" required> <br><br>
+
+        <label for="">City: </label>
+        <input type="text" name="city" required> <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" required> <br><br>
+
+        <label for="">Gender: </label>
+        <select name="gender" required>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="others">Others</option>
+        </select> <br><br>
+
+        <label>Height:</label>
+        <input type="number" step="0.01" name="height" required> <br><br>
+
+        <label>Weight:</label>
+        <input type="number" step="0.01" name="weight" required> <br><br>
+
+        <button type="submit">Create New Patient</button>
+    </form>
+
+    <h2>
+        Delete PATIENT Data
+    </h2>
+
+    <input type="text" id="deletePatientId" placeholder="Enter patient id (e.g P001)">
+
+    <button onclick="deletePatientId()">
+        Delete Patient Data
+    </button>
+    <script>
+
+        function deletePatientId() {
+
+            const id = document.getElementById('deletePatientId').value;
+
+            if (id) {
+                window.location.href = "/delete/" + id;
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+{
+    "P001": {
+        "name": "Sabyasachi Mondal",
+        "city": "Kolkata",
+        "age": 20,
+        "gender": "male",
+        "height": 2.1,
+        "weight": 80.0,
+        "bmi": 18.14,
+        "verdict": "Underweight"
+    },
+    "P002": {
+        "name": "Ravi Mehta",
+        "city": "Mumbai",
+        "age": 35,
+        "gender": "male",
+        "height": 1.75,
+        "weight": 85,
+        "bmi": 27.76,
+        "verdict": "Overweight"
+    },
+    "P003": {
+        "name": "Sneha Kulkarni",
+        "city": "Pune",
+        "age": 22,
+        "gender": "female",
+        "height": 1.6,
+        "weight": 45,
+        "bmi": 17.58,
+        "verdict": "Underweight"
+    },
+    "P004": {
+        "name": "Arjun Verma",
+        "city": "Mumbai",
+        "age": 40,
+        "gender": "male",
+        "height": 1.8,
+        "weight": 90.0,
+        "bmi": 27.78,
+        "verdict": "Normal"
+    },
+    "P005": {
+        "name": "Neha Sinha",
+        "city": "Kolkata",
+        "age": 30,
+        "gender": "female",
+        "height": 1.55,
+        "weight": 75,
+        "bmi": 31.22,
+        "verdict": "Obese"
+    },
+    "P006": {
+        "name": "Rahul shing",
+        "city": "Lakhnow",
+        "age": 50,
+        "gender": "male",
+        "height": 6.7,
+        "weight": 32.0,
+        "bmi": 0.71,
+        "verdict": "Underweight"
+    },
+    "P007": {
+        "name": "priya shorma",
+        "city": "Kolkata",
+        "age": 19,
+        "gender": "female",
+        "height": 4.5,
+        "weight": 55.0,
+        "bmi": 2.22,
+        "verdict": "Underweight"
+    }
+}

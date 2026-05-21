@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Created</title>
+</head>
+<body>
+    <h2 style="color: greenyellow;">Success!</h2>
+    <p>Patient <strong>{{ name }}</strong> has been added to the databbase.</p>
+    <p>Their assigned Patient ID is: <strong>{{ new_id }}</strong></p>
+
+    <br>
+    <a href="/patient/{{ new_id }}">View Patient Record</a> | 
+    <a href="/">Return to Home</a>
+</body>
+</html>

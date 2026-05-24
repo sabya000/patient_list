@@ -124,44 +124,6 @@ def view_patient(
     }
 )
 
-# ------------------------patient sort-------------------------
-# @app.get('/sort', response_class=HTMLResponse)
-# def sort_patients(
-#     sort_by: 
-#     str = Query(
-#         ..., 
-#         description='Sort on the basis of hight, weight or bmi'), 
-#         order: 
-#     str=Query(
-#         'asc',
-#         description='sort in the asc or desc order')):
-
-#     valid_field = ['height', 'weight', 'bmi']
-
-#     if sort_by not in valid_field:
-#         raise HTTPException(
-#             status_code=400, 
-#             detail=f'Invalid field select from {valid_field}')
-    
-#     if order not in ["asc", "desc"]:
-#         raise HTTPException(
-#             status_code=400,
-#             detail="Order must be 'asc' or 'desc'"
-#         )
-    
-#     data = load_data()
-
-#     sort_order = True if order=='desc' else False
-
-#     sorted_data = sorted(
-#         data.values(), 
-#         key=lambda x: x.get(sort_by, 0), 
-#         reverse=sort_order)
-
-#     return sorted_data
-
-#     #  # pass the patient data into the templets context
-
 # ------------------------patient creat-------------------------
 @app.post('/create', response_class=HTMLResponse)
 def create_pattient(
